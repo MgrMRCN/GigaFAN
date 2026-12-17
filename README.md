@@ -1,94 +1,55 @@
 <div align="center">
 
-  <img src="assets/app_icon.png" alt="GigaFAN Logo" width="128" height="128" />
+  <img src="assets/app_icon.png" alt="GigaFAN" width="112" height="112" />
 
-  # GigaFAN & GigaFAN PRO
+  # GigaFAN
 
-  **Ultra-lightweight, hardware-level fan controller designed specifically for gaming laptops.**  
-  *Silence the annoying fan whistle during daily tasks, take full control with custom curves, and stay cool under gaming loads.*
+  **Free, lightweight hardware fan controller for Clevo / Insyde DCHU laptops on Windows.**
 
-  [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-blue?style=for-the-badge&logo=windows)](https://github.com/MgrMRCN/GigaFAN)
-  [![Version](https://img.shields.io/badge/Version-v1.5.3-green?style=for-the-badge)](https://github.com/MgrMRCN/GigaFAN/releases)
-  [![Gumroad](https://img.shields.io/badge/Buy%20PRO%20Key-Gumroad%20$5.99-ff90e8?style=for-the-badge&logo=gumroad)](https://marcianek.gumroad.com/l/yaxxgc)
-  [![AlternativeTo](https://img.shields.io/badge/Listed%20on-AlternativeTo-brightgreen?style=for-the-badge)](https://alternativeto.net/software/gigafan/about/)
+  [![Download v2.0.0](https://img.shields.io/badge/Download-v2.0.0-38bdf8?style=for-the-badge&logo=github)](https://github.com/MgrMRCN/GigaFAN/releases/latest)
+  [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-1e293b?style=for-the-badge&logo=windows)](https://github.com/MgrMRCN/GigaFAN/releases/latest)
+  [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-Gumroad%20%240%2B-ff90e8?style=for-the-badge&logo=gumroad)](https://marcianek.gumroad.com/l/yaxxgc)
+  [![AlternativeTo](https://img.shields.io/badge/AlternativeTo-GigaFAN-34d399?style=for-the-badge)](https://alternativeto.net/software/gigafan/about/)
 
 </div>
 
 ---
-
-## 📸 Preview
 
 <div align="center">
-  <img src="assets/screenshot_main.png" alt="GigaFAN PRO Interface" width="850" />
+  <img src="assets/screenshot_main.png" alt="GigaFAN v2.0.0" width="860" />
 </div>
 
 ---
 
-## ⚡ The Problem GigaFAN Solves
+## Overview
 
-Many modern gaming laptops (such as **Gigabyte G5 / G7**, **Clevo barebones**, **Dream Machines**, **Hasee**, **XMG**, and other **Insyde DCHU / Clevo EC** platforms) suffer from frustrating factory fan curve behavior:
-- 🌀 **Annoying fan whistling and pulsing**: Fans ramp up and down aggressively even during light browsing, watching YouTube, or working in office apps.
-- 🐌 **Bloated OEM control centers**: Heavy proprietary background services consume significant CPU and RAM, frequently conflict with sleep/wake cycles, or reset custom fan curves.
-- 🎛️ **Lack of curve customization**: Factory presets rarely offer fine-grained temperature-to-RPM stepped curves.
+GigaFAN talks directly to the Embedded Controller (EC) on laptops using **Clevo / Insyde DCHU** (`InsydeDCHU.dll`) — including Gigabyte G5 / G7, Clevo NH5x / NP5x, Dream Machines, XMG, and similar platforms.
 
-**GigaFAN** communicates directly with your laptop's Embedded Controller (EC) via low-level hardware memory registers, providing **whisper-quiet operation, rock-solid stability, and sub-10 MB memory usage**.
+As of **v2.0.0**, GigaFAN is **100% free** with every feature unlocked — no license keys, no paywalls, and no bloated OEM background services.
 
----
+## Features
 
-## 🌟 Key Features
+- **5 built-in profiles + Turbo 100%**: `Ultra Quiet`, `Quiet`, `Balanced`, `Performance`, and `Factory` (restores OEM curve).
+- **Interactive 4-point fan curve editor**: drag points directly on the chart or fine-tune with spinboxes for CPU and GPU independently.
+- **Thermal safety built in**:
+  - Enforced duty floor at high temperatures (`>=45%` from `75°C`, `>=70%` from `85°C`, `100%` at P4).
+  - **ThermalGuard** 1 Hz watchdog with automatic escalation, fan-stall recovery, and failsafe Turbo.
+  - SHA-256 verified backup of the original OEM EC table for clean restore.
+- **Live telemetry**: CPU/GPU temperature, RPM, duty %, 60-second sparklines, and top active process indicator.
+- **Native desktop integration**: Polish and English UI, system tray menu, optional Windows autostart, and CLI flags (`--minimized`, `--profile`, `--restore`, `--status`).
 
-| Feature | Free Edition | PRO Edition ($5.99) |
-| :--- | :---: | :---: |
-| **Real-time CPU & GPU Thermal Monitoring** | ✅ | ✅ |
-| **RPM Speed Reading & Instant Gauge** | ✅ | ✅ |
-| **Ultra Quiet Profile (Fixed 1900 RPM)** | ✅ | ✅ |
-| **Quiet Office Profile (Fixed 2300 RPM)** | ✅ | ✅ |
-| **Balanced Profile (Stepped 2600 RPM)** | ✅ | ✅ |
-| **Performance Profile (3400 RPM)** | ✅ | ✅ |
-| **Interactive 4-Point Hardware EC Curve Editor** | ❌ | ✅ |
-| **Custom Curve Stepping** (40°C, 55°C, 70°C, 85°C) | ❌ | ✅ |
-| **Persistent Offline Hardware EEPROM Curve Flashing** | ❌ | ✅ |
-| **Dual GPU Fan Synchronization Mode** | ❌ | ✅ |
-| **Priority Support & Lifetime License** | ❌ | ✅ |
+## Download & Install
 
----
+1. Download **`GigaFAN_Setup.exe`** (installer) or **`GigaFAN.exe`** (portable) from [GitHub Releases](https://github.com/MgrMRCN/GigaFAN/releases/latest) or [Gumroad ($0+)](https://marcianek.gumroad.com/l/yaxxgc).
+2. Run as Administrator (required for direct EC hardware access).
+3. Pick a profile or drag your own fan curve and click **Apply**.
 
-## 🚀 Getting Started
+> **Requirements:** Windows 10 / 11 (64-bit) on a supported Clevo / Insyde DCHU laptop.
 
-### Requirements
-- **OS**: Windows 10 or Windows 11 (64-bit)
-- **Supported Hardware**: Gaming laptops based on Clevo / Insyde DCHU Embedded Controllers (Gigabyte G5/G7 KD, KE, KF, MF, GE, Clevo NH5x/NP5x, Dream Machines, etc.)
-- **Permissions**: Administrator privileges (required for direct EC hardware register communication).
+## Support the Project
 
-### How to Install
-1. Head over to our [Gumroad Store](https://marcianek.gumroad.com/l/yaxxgc) to download the setup package.
-2. Run `GigaFAN_Setup.exe` and follow the on-screen installer instructions.
-3. Launch GigaFAN from the desktop or start menu.
-4. Enjoy quiet computing immediately with one of the built-in quick presets!
+GigaFAN is free to use. If it quieted down your laptop and saved you some frustration, you can buy me a coffee on [Gumroad (pay what you want, $0+)](https://marcianek.gumroad.com/l/yaxxgc).
 
----
+## Feedback
 
-## 🔑 Upgrade to PRO
-
-Unlock the full potential of your cooling system with custom hardware curves:
-
-1. Purchase a lifetime license key on [Gumroad ($5.99)](https://marcianek.gumroad.com/l/yaxxgc).
-2. Open GigaFAN, click **⭐ Upgrade to PRO** in the top bar.
-3. Enter your license key (`GFPRO-XXXX-XXXX-XXXX-XXXX` or your Gumroad License Key) and click **Aktywuj**.
-4. The key is verified once and signed with an offline digital signature — works seamlessly 100% offline from that point forward!
-
----
-
-## 🛡️ Safety & Reliability
-
-- **No Registry or Driver Pollution**: GigaFAN does not install invasive background telemetry services.
-- **Fail-Safe Monitoring**: Thermal safety watchdogs prevent dangerous fan stops under high temperatures.
-- **Clean Uninstaller**: Easily remove GigaFAN at any time through Windows Settings / Control Panel.
-
----
-
-## 📬 Support & Community
-
-- **AlternativeTo**: [Check GigaFAN on AlternativeTo](https://alternativeto.net/software/gigafan/about/)
-- **Author**: MRCN
-- **Issues & Feedback**: Open an issue on this repository or reach out via your Gumroad receipt.
+Found a bug or want to report laptop compatibility? Open an [Issue](https://github.com/MgrMRCN/GigaFAN/issues).
