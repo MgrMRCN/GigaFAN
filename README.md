@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
   <img src="assets/app_icon.png" alt="GigaFAN" width="112" height="112" />
 
@@ -8,7 +8,8 @@
 
   [![Download v2.0.0](https://img.shields.io/badge/Download-v2.0.0-38bdf8?style=for-the-badge&logo=github)](https://github.com/MgrMRCN/GigaFAN/releases/latest)
   [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-1e293b?style=for-the-badge&logo=windows)](https://github.com/MgrMRCN/GigaFAN/releases/latest)
-  [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-Gumroad%20%240%2B-ff90e8?style=for-the-badge&logo=gumroad)](https://marcianek.gumroad.com/l/yaxxgc)
+  [![Buy me a coffee](https://img.shields.io/badge/Postaw%20kaw%C4%99-buycoffee.to-22c55e?style=for-the-badge)](https://buycoffee.to/mrcn)
+  [![Gumroad](https://img.shields.io/badge/Gumroad-%240%2B-ff90e8?style=for-the-badge&logo=gumroad)](https://marcianek.gumroad.com/l/yaxxgc)
   [![AlternativeTo](https://img.shields.io/badge/AlternativeTo-GigaFAN-34d399?style=for-the-badge)](https://alternativeto.net/software/gigafan/about/)
 
 </div>
@@ -48,7 +49,7 @@ As of **v2.0.0**, GigaFAN is **100% free** with every feature unlocked — no li
 
 ## Support the Project
 
-GigaFAN is free to use. If it quieted down your laptop and saved you some frustration, you can buy me a coffee on [Gumroad (pay what you want, $0+)](https://marcianek.gumroad.com/l/yaxxgc).
+GigaFAN is free to use. If it quieted down your laptop and saved you some frustration, you can buy me a coffee on [buycoffee.to](https://buycoffee.to/mrcn) (BLIK / PLN) or via [Gumroad (GigaFAN is free to use. If it quieted down your laptop and saved you some frustration, you can buy me a coffee on [Gumroad (pay what you want, $0+)](https://marcianek.gumroad.com/l/yaxxgc).+)](https://marcianek.gumroad.com/l/yaxxgc).
 
 ## Feedback
 
